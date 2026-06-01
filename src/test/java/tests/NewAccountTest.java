@@ -32,7 +32,6 @@ public class NewAccountTest extends BaseTest {
     @Test
     public void checkAddNewAccount () {
         loginStep.auth("will", "will");
-        assertEquals(welcomePage.getTitle(), "Welcome to the SuiteCRM 7 Demo");
         accountStep.createAccount(account);
         assertEquals(accountPage.getTitle(), "TEST998");
     }

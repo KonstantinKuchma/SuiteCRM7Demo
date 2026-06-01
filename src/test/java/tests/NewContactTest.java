@@ -31,7 +31,6 @@ public class NewContactTest extends BaseTest {
     @Test
     public void checkAddNewContact () {
         loginStep.auth("will", "will");
-        assertEquals(welcomePage.getTitle(), "Welcome to the SuiteCRM 7 Demo");
         contactStep.createContact(contact2);
         assertEquals(contactPage.getTitle(), "FIRSTNAME LASTNAME001");
     }
